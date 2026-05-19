@@ -600,19 +600,53 @@ const Icon = {
   Heart: () => <svg width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>,
 };
 
-// ─── MOCK DATA ─────────────────────────────────────────────────────────────────
+// ─── MOCK DATA (SERIES WISE) ──────────────────────────────────────────────────
+// ─── MOCK DATA (9 IMAGES PER SECTION SERIES) ──────────────────────────────────
 const PORTFOLIO_DATA = [
-  { id: 1, category: "Wedding", title: "Arjun & Priya — Udaipur", aspect: "tall", gradient: "linear-gradient(135deg, #2d1a0e 0%, #6b3a2a 50%, #1a0f07 100%)" },
-  { id: 2, category: "Portrait", title: "Studio Elegance Series", aspect: "wide", gradient: "linear-gradient(135deg, #0f1a2e 0%, #1e3a5f 50%, #0a1020 100%)" },
-  { id: 3, category: "Fashion", title: "Couture Editorial", aspect: "tall", gradient: "linear-gradient(135deg, #1a1a1a 0%, #3a3020 50%, #0a0a0a 100%)" },
-  { id: 4, category: "Wedding", title: "Rohan & Kavya — Jaipur", aspect: "square", gradient: "linear-gradient(135deg, #1f0e0e 0%, #5c2a1a 50%, #0f0707 100%)" },
-  { id: 5, category: "Events", title: "Corporate Gala 2024", aspect: "wide", gradient: "linear-gradient(135deg, #0a1a0a 0%, #1a3a2a 50%, #050f05 100%)" },
-  { id: 6, category: "Portrait", title: "Morning Light Sessions", aspect: "tall", gradient: "linear-gradient(135deg, #1a1500 0%, #4a3c10 50%, #0f0c00 100%)" },
-  { id: 7, category: "Fashion", title: "Monsoon Collection", aspect: "square", gradient: "linear-gradient(135deg, #0e1a1a 0%, #1e4040 50%, #070f0f 100%)" },
-  { id: 8, category: "Events", title: "Music Festival Coverage", aspect: "wide", gradient: "linear-gradient(135deg, #1a0a1a 0%, #3a1a40 50%, #0f0510 100%)" },
-  { id: 9, category: "Wedding", title: "Siddharth & Aisha — Goa", aspect: "tall", gradient: "linear-gradient(135deg, #0e1a0e 0%, #2a4a1a 50%, #070f07 100%)" },
-];
+  // ─── WEDDING SERIES (IDs 1-9) ───
+  { id: 1, category: "Wedding", title: "The Royal Entrance", aspect: "tall", gradient: "url('/images/wedding-1.jpg') center/cover no-repeat" },
+  { id: 2, category: "Wedding", title: "Grand Family Traditions", aspect: "square", gradient: "url('/images/wedding-2.jpg') center/cover no-repeat" },
+  { id: 3, category: "Wedding", title: "Vibrant Stage Smiles", aspect: "wide", gradient: "url('/images/wedding-3.jpg') center/cover no-repeat" },
+  { id: 4, category: "Wedding", title: "Sacred Rituals & Union", aspect: "tall", gradient: "url('/images/wedding-4.jpg') center/cover no-repeat" },
+  { id: 5, category: "Wedding", title: "The Majestic Groom", aspect: "tall", gradient: "url('/images/wedding-5.jpg') center/cover no-repeat" },
+  { id: 6, category: "Wedding", title: "Vows Under The Chandelier", aspect: "tall", gradient: "url('/images/wedding-6.jpg') center/cover no-repeat" },
+  { id: 7, category: "Wedding", title: "The Sacred Mandap Canopy", aspect: "wide", gradient: "url('/images/wedding-7.jpg') center/cover no-repeat" },
+  { id: 8, category: "Wedding", title: "Holy Phere Moments", aspect: "wide", gradient: "url('/images/wedding-8.jpg') center/cover no-repeat" },
+  { id: 9, category: "Wedding", title: "The Golden Bride Portrait", aspect: "tall", gradient: "url('/images/wedding-9.jpg') center/cover no-repeat" },
 
+  // ─── PORTRAIT SERIES (IDs 11-19) ───
+  { id: 11, category: "Portrait", title: "Midnight Horseback Romance", aspect: "wide", gradient: "url('/images/portrait-1.jpg') center/cover no-repeat" },
+  { id: 12, category: "Portrait", title: "Serene Waterside Embrace", aspect: "wide", gradient: "url('/images/portrait-2.jpg') center/cover no-repeat" },
+  { id: 13, category: "Portrait", title: "Heritage Courtyard Walk", aspect: "tall", gradient: "url('/images/portrait-3.jpg') center/cover no-repeat" },
+  { id: 14, category: "Portrait", title: "Framed In Love", aspect: "tall", gradient: "url('/images/portrait-4.jpg') center/cover no-repeat" },
+  { id: 15, category: "Portrait", title: "Rustic Village Trails", aspect: "wide", gradient: "url('/images/portrait-5.jpg') center/cover no-repeat" },
+  { id: 16, category: "Portrait", title: "Palace Architecture Gaze", aspect: "tall", gradient: "url('/images/portrait-6.jpg') center/cover no-repeat" },
+  { id: 17, category: "Portrait", title: "Fortress Love Stories", aspect: "tall", gradient: "url('/images/portrait-7.jpg') center/cover no-repeat" },
+  { id: 18, category: "Portrait", title: "Candid Retro Newspaper", aspect: "wide", gradient: "url('/images/portrait-8.jpg') center/cover no-repeat" },
+  { id: 19, category: "Portrait", title: "Stairway To Togetherness", aspect: "wide", gradient: "url('/images/portrait-9.jpg') center/cover no-repeat" },
+
+  // ─── FASHION SERIES (IDs 21-29) ───
+  { id: 21, category: "Fashion", title: "Sunroof Cinematic Ride", aspect: "wide", gradient: "url('/images/fashion-1.jpg') center/cover no-repeat" },
+  { id: 22, category: "Fashion", title: "Forest Pathway Walk", aspect: "tall", gradient: "url('/images/fashion-2.jpg') center/cover no-repeat" },
+  { id: 23, category: "Fashion", title: "Vintage Car Chronicles", aspect: "wide", gradient: "url('/images/fashion-3.jpg') center/cover no-repeat" },
+  { id: 24, category: "Fashion", title: "Night Glow Intimacy", aspect: "wide", gradient: "url('/images/fashion-4.jpg') center/cover no-repeat" },
+  { id: 25, category: "Fashion", title: "Dreamy Canopy Dinner", aspect: "tall", gradient: "url('/images/fashion-5.jpg') center/cover no-repeat" },
+  { id: 26, category: "Fashion", title: "Shadows In The Dark", aspect: "wide", gradient: "url('/images/fashion-6.jpg') center/cover no-repeat" },
+  { id: 27, category: "Fashion", title: "Pure Lakeside Grace", aspect: "tall", gradient: "url('/images/fashion-7.jpg') center/cover no-repeat" },
+  { id: 28, category: "Fashion", title: "Reflection Of Love", aspect: "wide", gradient: "url('/images/fashion-8.jpg') center/cover no-repeat" },
+  { id: 29, category: "Fashion", title: "Step-Well Royal Aesthetics", aspect: "wide", gradient: "url('/images/fashion-9.jpg') center/cover no-repeat" },
+
+  // ─── EVENTS SERIES (IDs 31-39) ───
+  { id: 31, category: "Events", title: "Auspicious Haldi Beginnings", aspect: "wide", gradient: "url('/images/event-1.jpg') center/cover no-repeat" },
+  { id: 32, category: "Events", title: "Traditional Wedding Rituals", aspect: "wide", gradient: "url('/images/event-2.jpg') center/cover no-repeat" },
+  { id: 33, category: "Events", title: "Joyous Yellow Festivities", aspect: "wide", gradient: "url('/images/event-3.jpg') center/cover no-repeat" },
+  { id: 34, category: "Events", title: "Bride To Be Celebration", aspect: "wide", gradient: "url('/images/event-4.jpg') center/cover no-repeat" },
+  { id: 35, category: "Events", title: "Dancing The Night Away", aspect: "tall", gradient: "url('/images/event-5.jpg') center/cover no-repeat" },
+  { id: 36, category: "Events", title: "Candid Festive Laughs", aspect: "wide", gradient: "url('/images/event-6.jpg') center/cover no-repeat" },
+  { id: 37, category: "Events", title: "Colorful Sangeet Vibrance", aspect: "wide", gradient: "url('/images/event-7.jpg') center/cover no-repeat" },
+  { id: 38, category: "Events", title: "Pre-Wedding Festive Joy", aspect: "wide", gradient: "url('/images/event-8.jpg') center/cover no-repeat" },
+  { id: 39, category: "Events", title: "Cultural Traditions In Motion", aspect: "wide", gradient: "url('/images/event-9.jpg') center/cover no-repeat" },
+];
 const TESTIMONIALS = [
   { id: 1, name: "Priya Sharma", role: "Bride — Udaipur Wedding", rating: 5, text: "The Maker Vibes team didn't just capture our wedding — they told our love story. Every frame is a painting. We cry happy tears every time we look at our album.", avatar: "PS" },
   { id: 2, name: "Rohit Mehra", role: "CEO, Mehra Enterprises", rating: 5, text: "For our annual corporate gala, they delivered cinematic coverage that made our brand look world-class. Exceptional professionalism from inquiry to final delivery.", avatar: "RM" },
@@ -621,32 +655,32 @@ const TESTIMONIALS = [
 ];
 
 const SERVICES = [
-  { icon: "💍", title: "Wedding Photography", desc: "Complete wedding coverage from pre-wedding rituals to reception. Candid, traditional & cinematic storytelling.", price: "Starting ₹85,000", tag: "Most Popular" },
-  { icon: "💑", title: "Pre-Wedding Shoots", desc: "Intimate couple sessions at curated locations. Golden hour magic, travel shoots, and concept stories.", price: "Starting ₹35,000", tag: "" },
-  { icon: "🎉", title: "Events & Corporates", desc: "Galas, conferences, product launches, brand events. Professional coverage with editorial quality.", price: "Starting ₹25,000", tag: "" },
-  { icon: "🎭", title: "Portrait Sessions", desc: "Individual, family & professional portraits. Studio and outdoor. Personal branding photography.", price: "Starting ₹15,000", tag: "" },
-  { icon: "👗", title: "Fashion & Editorial", desc: "Lookbooks, magazine editorials, brand campaigns. Collaborations with designers & stylists.", price: "Starting ₹45,000", tag: "" },
-  { icon: "📦", title: "Product Photography", desc: "E-commerce, luxury goods, food & beverage. Clean studio or lifestyle context photography.", price: "Starting ₹20,000", tag: "" },
+  { icon: "✧", title: "Signature Weddings", desc: "Authentic, raw, and cinematic storytelling of your big day. We focus on capturing real, unscripted emotions over forced poses.", price: "Custom Quote" },
+  { icon: "🎞️", title: "Pre-Wedding Stills & Films", desc: "Your unique love story captured at breathtaking locations. We design custom concepts that match your personality and vibe.", price: "Starting ₹35,000" },
+  { icon: "🥂", title: "Luxury Events", desc: "Discreet and premium visual coverage for high-profile events, corporate galas, and intimate private celebrations.", price: "Starting ₹25,000" },
+  { icon: "✨", title: "Editorial Portraits", desc: "High-end studio and natural light portrait sessions designed for artists, founders, and personal branding.", price: "Starting ₹15,000" },
+  { icon: "📸", title: "Fashion Campaigns", desc: "Creative brand campaigns and lookbooks crafted with industry-standard lighting, styling, and retouching.", price: "Custom Quote" },
+  { icon: "✦", title: "Commercial Projects", desc: "Scroll-stopping commercial and product photography designed to elevate your brand's digital presence.", price: "On Request" }
 ];
 
 const PACKAGES = [
   {
-    name: "Essence",
-    price: "₹35,000",
+    name: "Silver Package",
+    price: "₹14,999",
     desc: "Perfect for intimate occasions",
     features: ["6 Hours Coverage", "1 Photographer", "500+ Edited Images", "Online Gallery", "10 Premium Prints", "2-Week Delivery"],
     featured: false,
   },
   {
     name: "Luminary",
-    price: "₹75,000",
+    price: "₹35,999",
     desc: "Our most sought-after experience",
     features: ["10 Hours Coverage", "2 Photographers", "1000+ Edited Images", "Cinematic Highlight Film", "Premium Album (60 pages)", "Same-Day Preview", "1 Pre-Wedding Session", "Priority Delivery"],
     featured: true,
   },
   {
     name: "Legacy",
-    price: "₹1,40,000",
+    price: "₹,89,999",
     desc: "The complete signature experience",
     features: ["Full Day + Evening", "3 Photographers + Videographer", "Unlimited Edited Images", "Full Feature Film (60 min)", "Heirloom Album", "Pre-Wedding + Engagement", "Drone Coverage", "Private Gallery App", "Printed Coffee Table Book"],
     featured: false,
@@ -755,7 +789,7 @@ function Navbar({ currentPage, setPage }) {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navItems = ["Home", "About", "Services", "Portfolio", "Packages", "Testimonials", "FAQ", "Contact"];
+  const navItems = ["Home", "About", "Services", "Portfolio", "Testimonials", "FAQ", "Contact"];
 
   const navigate = (page) => {
     setPage(page);
@@ -860,82 +894,99 @@ function Navbar({ currentPage, setPage }) {
 }
 
 // ─── FOOTER ───────────────────────────────────────────────────────────────────
+// ─── FOOTER ───────────────────────────────────────────────────────────────────
 function Footer({ setPage }) {
-  const navigate = (p) => { setPage(p); window.scrollTo({ top: 0, behavior: "smooth" }); };
+  const navigate = (p) => { 
+    setPage(p); 
+    window.scrollTo({ top: 0, behavior: "instant" }); 
+  };
+
+  // Hover effect ke liye simple inline style variables
+  const textLinkStyle = { fontSize: 15, color: "rgba(245,240,235,0.5)", cursor: "pointer", textDecoration: "none", transition: "color 0.3s ease" };
+  const iconLinkStyle = { color: "rgba(245,240,235,0.4)", transition: "all 0.3s ease", display: "flex", padding: "8px 0" };
 
   return (
     <footer style={{ background: COLORS.carbon, borderTop: "1px solid rgba(245,240,235,0.06)", padding: "80px 48px 40px" }}>
       <div style={{ maxWidth: 1200, margin: "0 auto" }}>
+        
+        {/* 4 Columns Grid */}
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 48, marginBottom: 64 }}>
-          {/* Brand */}
+          
+          {/* Column 1: Brand & Social Icons */}
           <div>
-            <div style={{ fontFamily: FONTS.display, fontSize: 20, color: COLORS.gold, marginBottom: 8, letterSpacing: "0.08em" }}>
-              THE MAKER VIBES
-            </div>
-            <div style={{ fontFamily: FONTS.sans, fontSize: 10, letterSpacing: "0.3em", color: "rgba(245,240,235,0.3)", textTransform: "uppercase", marginBottom: 20 }}>
-              Photography
-            </div>
-            <p style={{ fontSize: 15, color: "rgba(245,240,235,0.5)", lineHeight: 1.8 }}>
+            <div style={{ fontFamily: FONTS.display, fontSize: 20, color: COLORS.gold, marginBottom: 8, letterSpacing: "0.08em" }}>THE MAKER VIBES</div>
+            <div style={{ fontFamily: FONTS.sans, fontSize: 10, letterSpacing: "0.3em", color: "rgba(245,240,235,0.3)", textTransform: "uppercase", marginBottom: 20 }}>Photography</div>
+            <p style={{ fontSize: 15, color: "rgba(245,240,235,0.5)", lineHeight: 1.8, marginBottom: 24 }}>
               Crafting visual legacies through the art of photography. Based in India, shooting worldwide.
             </p>
-            <div style={{ display: "flex", gap: 16, marginTop: 24, color: "rgba(245,240,235,0.4)" }}>
-              <span style={{ cursor: "pointer", transition: "color 0.3s" }} onMouseEnter={e => e.target.style.color = COLORS.gold} onMouseLeave={e => e.target.style.color = "rgba(245,240,235,0.4)"}><Icon.Instagram /></span>
-              <span style={{ cursor: "pointer", transition: "color 0.3s" }} onMouseEnter={e => e.target.style.color = COLORS.gold} onMouseLeave={e => e.target.style.color = "rgba(245,240,235,0.4)"}><Icon.Mail /></span>
-              <span style={{ cursor: "pointer", transition: "color 0.3s" }} onMouseEnter={e => e.target.style.color = COLORS.gold} onMouseLeave={e => e.target.style.color = "rgba(245,240,235,0.4)"}><Icon.Phone /></span>
+            {/* Clickable Icons */}
+            <div style={{ display: "flex", gap: 20 }}>
+              <a href="https://instagram.com/themakervibes_photography" target="_blank" rel="noopener noreferrer" style={iconLinkStyle} onMouseEnter={e => e.currentTarget.style.color = COLORS.gold} onMouseLeave={e => e.currentTarget.style.color = "rgba(245,240,235,0.4)"}>
+                <Icon.Instagram />
+              </a>
+              <a href="mailto:themakervibes@gmail.com" style={iconLinkStyle} onMouseEnter={e => e.currentTarget.style.color = COLORS.gold} onMouseLeave={e => e.currentTarget.style.color = "rgba(245,240,235,0.4)"}>
+                <Icon.Mail />
+              </a>
+              <a href="tel:+919876445623" style={iconLinkStyle} onMouseEnter={e => e.currentTarget.style.color = COLORS.gold} onMouseLeave={e => e.currentTarget.style.color = "rgba(245,240,235,0.4)"}>
+                <Icon.Phone />
+              </a>
             </div>
           </div>
 
-          {/* Links */}
+          {/* Column 2: Navigation */}
           <div>
             <h4 style={{ fontFamily: FONTS.sans, fontSize: 11, letterSpacing: "0.2em", textTransform: "uppercase", color: COLORS.gold, marginBottom: 24 }}>Navigation</h4>
-            <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-              {["Home", "About", "Services", "Portfolio", "Packages", "Contact"].map(p => (
-                <span key={p} onClick={() => navigate(p)} style={{ fontSize: 15, color: "rgba(245,240,235,0.5)", cursor: "pointer", transition: "color 0.3s" }}
-                  onMouseEnter={e => e.target.style.color = COLORS.chalk} onMouseLeave={e => e.target.style.color = "rgba(245,240,235,0.5)"}>
+            <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+              {["Home", "About", "Services", "Portfolio", "Contact"].map(p => (
+                <span key={p} onClick={() => navigate(p)} style={textLinkStyle} onMouseEnter={e => e.currentTarget.style.color = COLORS.gold} onMouseLeave={e => e.currentTarget.style.color = "rgba(245,240,235,0.5)"}>
                   {p}
                 </span>
               ))}
             </div>
           </div>
 
-          {/* Services */}
+          {/* Column 3: Services (As per your screenshot) */}
           <div>
             <h4 style={{ fontFamily: FONTS.sans, fontSize: 11, letterSpacing: "0.2em", textTransform: "uppercase", color: COLORS.gold, marginBottom: 24 }}>Services</h4>
-            <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-              {["Wedding Photography", "Pre-Wedding Shoots", "Fashion & Editorial", "Events & Corporate", "Portrait Sessions", "Product Photography"].map(s => (
-                <span key={s} style={{ fontSize: 15, color: "rgba(245,240,235,0.5)" }}>{s}</span>
+            <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+              {["Wedding Photography", "Pre-Wedding Shoots", "Fashion & Editorial", "Events & Corporate", "Portrait Sessions"].map(s => (
+                <span key={s} onClick={() => navigate("Services")} style={textLinkStyle} onMouseEnter={e => e.currentTarget.style.color = COLORS.gold} onMouseLeave={e => e.currentTarget.style.color = "rgba(245,240,235,0.5)"}>
+                  {s}
+                </span>
               ))}
             </div>
           </div>
 
-          {/* Contact */}
+          {/* Column 4: Get In Touch (Clickable Links) */}
           <div>
             <h4 style={{ fontFamily: FONTS.sans, fontSize: 11, letterSpacing: "0.2em", textTransform: "uppercase", color: COLORS.gold, marginBottom: 24 }}>Get In Touch</h4>
-            <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-              <div style={{ display: "flex", gap: 12, alignItems: "flex-start", color: "rgba(245,240,235,0.5)" }}>
-                <span style={{ marginTop: 2, color: COLORS.gold }}><Icon.Mail /></span>
-                <span style={{ fontSize: 15 }}>hello@makervibes.in</span>
-              </div>
-              <div style={{ display: "flex", gap: 12, alignItems: "flex-start", color: "rgba(245,240,235,0.5)" }}>
-                <span style={{ marginTop: 2, color: COLORS.gold }}><Icon.Phone /></span>
-                <span style={{ fontSize: 15 }}>+91 98765 43210</span>
-              </div>
-              <div style={{ display: "flex", gap: 12, alignItems: "flex-start", color: "rgba(245,240,235,0.5)" }}>
-                <span style={{ marginTop: 2, color: COLORS.gold }}><Icon.MapPin /></span>
-                <span style={{ fontSize: 15 }}>Ludhiana, Punjab<br />Available Worldwide</span>
+            <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+              {/* Clickable Email */}
+              <a href="mailto:themakervibes@gmail.com" style={{ display: "flex", gap: 12, alignItems: "flex-start", textDecoration: "none" }}>
+                <span style={{ color: COLORS.gold }}><Icon.Mail /></span>
+                <span style={textLinkStyle} onMouseEnter={e => e.currentTarget.style.color = COLORS.gold} onMouseLeave={e => e.currentTarget.style.color = "rgba(245,240,235,0.5)"}>themakervibes@gmail.com</span>
+              </a>
+              {/* Clickable Phone */}
+              <a href="tel:+919876445623" style={{ display: "flex", gap: 12, alignItems: "flex-start", textDecoration: "none" }}>
+                <span style={{ color: COLORS.gold }}><Icon.Phone /></span>
+                <span style={textLinkStyle} onMouseEnter={e => e.currentTarget.style.color = COLORS.gold} onMouseLeave={e => e.currentTarget.style.color = "rgba(245,240,235,0.5)"}>+91 98764 45623</span>
+              </a>
+              {/* Location */}
+              <div style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
+                <span style={{ color: COLORS.gold }}><Icon.MapPin /></span>
+                <span style={{ fontSize: 15, color: "rgba(245,240,235,0.5)", lineHeight: 1.6 }}>Ludhiana, Punjab<br/>Available Worldwide</span>
               </div>
             </div>
           </div>
+
         </div>
 
-        <div style={{ borderTop: "1px solid rgba(245,240,235,0.06)", paddingTop: 32, display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
-          <p style={{ fontFamily: FONTS.sans, fontSize: 12, color: "rgba(245,240,235,0.3)" }}>
-            © 2024 The Maker Vibes Photography. All rights reserved.
-          </p>
-          <p style={{ fontFamily: FONTS.sans, fontSize: 12, color: "rgba(245,240,235,0.3)" }}>
-            Crafted with vision. Built for legacy.
-          </p>
+        {/* Bottom Copyright Bar */}
+        <div style={{ borderTop: "1px solid rgba(245,240,235,0.06)", paddingTop: 32, display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 16 }}>
+          <p style={{ fontFamily: FONTS.sans, fontSize: 12, color: "rgba(245,240,235,0.3)" }}>© 2026 The Maker Vibes Photography. All rights reserved.</p>
+          <p style={{ fontFamily: FONTS.sans, fontSize: 12, color: "rgba(245,240,235,0.3)" }}>Crafted with vision. Built for legacy.</p>
         </div>
+
       </div>
     </footer>
   );
@@ -950,50 +1001,91 @@ function HomePage({ setPage }) {
 
   const navigate = (p) => { setPage(p); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
+  // 🚀 CINEMATIC CAROUSEL LOGIC 🚀
+  const [currentSlide, setCurrentSlide] = useState(0);
+  
+  // 🎯 FIXED: Purane names ko portfolio series ke matching paths se replace kar diya hai
+  const heroImages = [
+    '/images/hero.jpg',        // Image 1: Main background
+    '/images/portrait-1.jpg',  // Image 2: Purani 2.jpg ka naya path
+    '/images/portrait-2.jpg'   // Image 3: Purani 6.jpg ka naya path
+  ];
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % heroImages.length);
+    }, 4000); // 4 second fade duration
+    return () => clearInterval(timer);
+  }, [heroImages.length]);
+
   return (
     <div>
-      {/* HERO */}
-      <section style={{ minHeight: "100vh", position: "relative", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
-        {/* Cinematic background */}
-        <div style={{
-          position: "absolute", inset: 0,
-          background: "linear-gradient(135deg, #0a0805 0%, #1a1008 30%, #0a0a0a 60%, #050810 100%)",
-        }} />
-        {/* Grid pattern */}
-        <div style={{
-          position: "absolute", inset: 0,
-          backgroundImage: "linear-gradient(rgba(200,169,110,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(200,169,110,0.03) 1px, transparent 1px)",
-          backgroundSize: "80px 80px",
-        }} />
-        {/* Radial glow */}
-        <div style={{
-          position: "absolute", inset: 0,
-          background: "radial-gradient(ellipse 60% 50% at 50% 50%, rgba(200,169,110,0.07) 0%, transparent 70%)",
-        }} />
+      {/* 1. HERO SECTION WITH FADING CAROUSEL */}
+      <section style={{ height: "100vh", position: "relative", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
+        
+  {/* Carousel Backgrounds */}
+{heroImages.map((img, index) => (
+  <div 
+    key={index}
+    style={{ 
+      position: "absolute", 
+      inset: 0, 
+      backgroundImage: `url('${img}')`, 
+      backgroundSize: "cover", 
+      // 🎯 FIXED: Agar 'hero.jpg' hai toh use upar aur center se align karo taaki phone mein chehre na katein
+      backgroundPosition: img.includes('hero.jpg') ? "center 15%" : "center center", 
+      opacity: currentSlide === index ? 0.6 : 0, 
+      transition: "opacity 1.5s ease-in-out", 
+      zIndex: 0
+    }} 
+  />
+))}
+
+        {/* Decorative Grids & Glow */}
+        <div style={{ position: "absolute", inset: 0, backgroundImage: "linear-gradient(rgba(200,169,110,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(200,169,110,0.03) 1px, transparent 1px)", backgroundSize: "80px 80px", zIndex: 1 }} />
+        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 60% 50% at 50% 50%, rgba(200,169,110,0.07) 0%, transparent 70%)", zIndex: 1 }} />
 
         {/* Decorative corners */}
-        <svg style={{ position: "absolute", top: 100, left: 48, opacity: 0.3 }} width="80" height="80" viewBox="0 0 80 80" fill="none">
+        <svg style={{ position: "absolute", top: 100, left: 48, opacity: 0.3, zIndex: 1 }} width="80" height="80" viewBox="0 0 80 80" fill="none">
           <path d="M0 80V0h80" stroke="#c8a96e" strokeWidth="0.5"/>
         </svg>
-        <svg style={{ position: "absolute", bottom: 100, right: 48, opacity: 0.3 }} width="80" height="80" viewBox="0 0 80 80" fill="none">
+        <svg style={{ position: "absolute", bottom: 100, right: 48, opacity: 0.3, zIndex: 1 }} width="80" height="80" viewBox="0 0 80 80" fill="none">
           <path d="M80 0v80H0" stroke="#c8a96e" strokeWidth="0.5"/>
         </svg>
 
-        {/* Hero Content */}
-        <div style={{ textAlign: "center", padding: "120px 24px 80px", maxWidth: 900, position: "relative", zIndex: 1 }}>
+        {/* Refined Hero Content */}
+        <div style={{ textAlign: "center", padding: "0 24px", maxWidth: 900, position: "relative", zIndex: 2, marginTop: "60px" }}>
           <div style={{ animation: "fadeIn 1s ease forwards", animationDelay: "0.2s", opacity: 0 }}>
-            <span className="section-label" style={{ display: "block", marginBottom: 32 }}>Luxury Photography Studio</span>
+            <span className="section-label" style={{ display: "block", marginBottom: 20 }}>Luxury Photography Studio</span>
           </div>
 
-          <h1 className="hero-title" style={{ animation: "fadeUp 1s ease forwards", animationDelay: "0.4s", opacity: 0, marginBottom: 24, color: COLORS.chalk }}>
-            We Don't Just{" "}
-            <span style={{ fontStyle: "italic", color: COLORS.gold }}>Capture</span>
-            <br />Moments — We{" "}
-            <span style={{ fontStyle: "italic" }}>Craft</span> Legacies
+          <h1 style={{ 
+            animation: "fadeUp 1s ease forwards", 
+            animationDelay: "0.4s", 
+            opacity: 0, 
+            fontFamily: FONTS.display, 
+            fontSize: "clamp(2rem, 5vw, 4rem)", 
+            lineHeight: 1.15, 
+            marginBottom: 20, 
+            color: COLORS.chalk,
+            letterSpacing: "-0.01em"
+          }}>
+            We Don't Just <span style={{ fontStyle: "italic", color: COLORS.gold }}>Capture</span><br />
+            Moments — We <span style={{ fontStyle: "italic" }}>Craft</span> Legacies
           </h1>
 
-          <p style={{ animation: "fadeUp 1s ease forwards", animationDelay: "0.6s", opacity: 0, fontFamily: FONTS.body, fontSize: "clamp(1.1rem, 2.5vw, 1.4rem)", color: "rgba(245,240,235,0.65)", maxWidth: 600, margin: "0 auto 48px", lineHeight: 1.8 }}>
-            Award-winning photography with a cinematic eye. Weddings, portraits, fashion & beyond — each story told with artistry and soul.
+          <p style={{ 
+            animation: "fadeUp 1s ease forwards", 
+            animationDelay: "0.6s", 
+            opacity: 0, 
+            fontFamily: FONTS.body, 
+            fontSize: "clamp(1rem, 1.8vw, 1.25rem)", 
+            color: "rgba(245,240,235,0.75)", 
+            maxWidth: 600, 
+            margin: "0 auto 36px", 
+            lineHeight: 1.65 
+          }}>
+            Award-winning photography with a cinematic eye. Weddings, portraits, fashion & beyond – each story told with purpose and passion.
           </p>
 
           <div style={{ animation: "fadeUp 1s ease forwards", animationDelay: "0.8s", opacity: 0, display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
@@ -1004,16 +1096,10 @@ function HomePage({ setPage }) {
               View Portfolio <Icon.Camera />
             </button>
           </div>
-
-          {/* Scroll indicator */}
-          <div style={{ marginTop: 80, opacity: 0, animation: "fadeIn 1s ease 1.2s forwards" }}>
-            <div style={{ width: 1, height: 60, background: "linear-gradient(180deg, rgba(200,169,110,0.6), transparent)", margin: "0 auto" }} />
-            <p style={{ fontFamily: FONTS.sans, fontSize: 10, letterSpacing: "0.3em", color: "rgba(245,240,235,0.3)", marginTop: 12, textTransform: "uppercase" }}>Scroll to explore</p>
-          </div>
         </div>
       </section>
 
-      {/* FEATURED WORK PREVIEW */}
+      {/* 2. FEATURED WORK PREVIEW */}
       <section style={{ padding: "80px 24px", background: COLORS.carbon }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <div className="section-reveal" style={{ textAlign: "center", marginBottom: 56 }}>
@@ -1045,24 +1131,42 @@ function HomePage({ setPage }) {
         </div>
       </section>
 
-      {/* STATS */}
-      <section style={{ padding: "80px 24px", background: COLORS.ash, borderTop: "1px solid rgba(200,169,110,0.15)", borderBottom: "1px solid rgba(200,169,110,0.15)" }}>
-        <div style={{ maxWidth: 1000, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 48, textAlign: "center" }}>
+      {/* 3. STATS (PREMIUM EDITORIAL LOOK) */}
+      <section style={{ padding: "100px 24px", background: COLORS.carbon, borderTop: "1px solid rgba(245,240,235,0.03)", borderBottom: "1px solid rgba(245,240,235,0.03)" }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: 32, textAlign: "center" }}>
           {[
-            { value: count1, suffix: "+", label: "Stories Told", icon: "📷", ref: ref1 },
-            { value: count2, suffix: "+", label: "Happy Clients", icon: "💛", ref: ref2 },
-            { value: count3, suffix: " yrs", label: "Of Excellence", icon: "⭐", ref: ref3 },
+            { value: count1, suffix: "+", label: "Stories Told", ref: ref1 },
+            { value: count2, suffix: "+", label: "Happy Clients", ref: ref2 },
+            { value: count3, suffix: " yrs", label: "Of Excellence", ref: ref3 },
           ].map((stat, i) => (
-            <div key={i} ref={stat.ref} className="section-reveal">
-              <div style={{ fontSize: 32, marginBottom: 12 }}>{stat.icon}</div>
-              <div className="stat-number">{stat.value}{stat.suffix}</div>
-              <div style={{ fontFamily: FONTS.sans, fontSize: 12, letterSpacing: "0.15em", color: "rgba(245,240,235,0.5)", marginTop: 8, textTransform: "uppercase" }}>{stat.label}</div>
+            <div key={i} ref={stat.ref} className="section-reveal card-hover" style={{ 
+              padding: "48px 24px", 
+              background: COLORS.obsidian, 
+              border: "1px solid rgba(200,169,110,0.1)", 
+              position: "relative",
+              overflow: "hidden",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center"
+            }}>
+              <div style={{ position: "absolute", top: -15, right: -10, fontSize: 140, fontFamily: FONTS.display, color: "rgba(200,169,110,0.04)", lineHeight: 1, zIndex: 0 }}>
+                0{i+1}
+              </div>
+              <div style={{ position: "relative", zIndex: 1 }}>
+                <div className="stat-number" style={{ fontSize: "clamp(3.5rem, 6vw, 4.5rem)", lineHeight: 1, color: COLORS.chalk }}>
+                  {stat.value}<span style={{ color: COLORS.gold }}>{stat.suffix}</span>
+                </div>
+                <div style={{ width: "40px", height: "1px", background: COLORS.gold, margin: "20px auto", opacity: 0.5 }} />
+                <div style={{ fontFamily: FONTS.sans, fontSize: 11, letterSpacing: "0.25em", color: "rgba(245,240,235,0.5)", textTransform: "uppercase" }}>
+                  {stat.label}
+                </div>
+              </div>
             </div>
           ))}
         </div>
       </section>
 
-      {/* SERVICES PREVIEW */}
+      {/* 4. SERVICES PREVIEW */}
       <section style={{ padding: "100px 24px", background: COLORS.obsidian }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <div className="section-reveal" style={{ textAlign: "center", marginBottom: 64 }}>
@@ -1076,7 +1180,6 @@ function HomePage({ setPage }) {
                 <div style={{ fontSize: 36, marginBottom: 20 }}>{s.icon}</div>
                 <h3 style={{ fontFamily: FONTS.display, fontSize: 22, color: COLORS.chalk, marginBottom: 12 }}>{s.title}</h3>
                 <p style={{ fontSize: 15, color: "rgba(245,240,235,0.5)", lineHeight: 1.7, marginBottom: 20 }}>{s.desc}</p>
-                <div style={{ fontFamily: FONTS.sans, fontSize: 12, color: COLORS.gold, letterSpacing: "0.05em" }}>{s.price}</div>
               </div>
             ))}
           </div>
@@ -1086,7 +1189,7 @@ function HomePage({ setPage }) {
         </div>
       </section>
 
-      {/* TESTIMONIAL PREVIEW */}
+      {/* 5. TESTIMONIAL PREVIEW */}
       <section style={{ padding: "100px 24px", background: COLORS.carbon }}>
         <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center" }}>
           <div className="section-reveal" style={{ marginBottom: 48 }}>
@@ -1107,7 +1210,7 @@ function HomePage({ setPage }) {
         </div>
       </section>
 
-      {/* CTA BANNER */}
+      {/* 6. CTA BANNER */}
       <section style={{ padding: "100px 24px", background: "linear-gradient(135deg, #0f0b06, #1a1206, #0a0a0a)", borderTop: "1px solid rgba(200,169,110,0.2)", borderBottom: "1px solid rgba(200,169,110,0.2)", textAlign: "center" }}>
         <div className="section-reveal" style={{ maxWidth: 700, margin: "0 auto" }}>
           <SectionLabel>Start Your Journey</SectionLabel>
@@ -1130,7 +1233,6 @@ function HomePage({ setPage }) {
     </div>
   );
 }
-
 // ─── ABOUT PAGE ───────────────────────────────────────────────────────────────
 function AboutPage({ setPage }) {
   useScrollReveal();
@@ -1138,27 +1240,33 @@ function AboutPage({ setPage }) {
 
   return (
     <div style={{ paddingTop: 100 }}>
-      {/* Hero */}
+      {/* Hero Section (Cinematic Text + Image Layout) */}
       <section style={{ padding: "80px 24px", background: COLORS.carbon }}>
         <div style={{ maxWidth: 1100, margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr", gap: 80, alignItems: "center" }}>
           <div className="section-reveal">
-            <SectionLabel>Our Story</SectionLabel>
-            <h1 className="section-title" style={{ marginBottom: 24 }}>Photography is Our<br /><span style={{ fontStyle: "italic", color: COLORS.gold }}>Love Language</span></h1>
+            <SectionLabel>The Maker Vibes</SectionLabel>
+            <h1 className="section-title" style={{ marginBottom: 24, lineHeight: 1.2 }}>
+              Your Grandest Days,<br />
+              <span style={{ fontStyle: "italic", color: COLORS.gold }}>Cinematically Immortalized.</span>
+            </h1>
             <p style={{ fontSize: 17, color: "rgba(245,240,235,0.65)", lineHeight: 1.9, marginBottom: 24 }}>
-              The Maker Vibes Photography was born from a singular obsession: that every human moment deserves to be seen in its most beautiful truth.
+              We don't just document events; we bottle up the raw magic of your biggest days. From the quiet, unscripted glances to the roaring energy of a grand celebration, we capture it all with a bold, cinematic, and editorial eye.
             </p>
             <p style={{ fontSize: 17, color: "rgba(245,240,235,0.65)", lineHeight: 1.9, marginBottom: 40 }}>
-              Founded in 2016, we've spent 8 years refining our craft — blending editorial precision with emotional intuition to create images that endure across generations.
+              For over 8 years, we’ve been the silent storytellers behind stunning weddings and luxury events. We anticipate the fleeting moments before they happen, ensuring your legacy is preserved in its most breathtaking and authentic form.
             </p>
-            <button className="btn-primary" onClick={() => navigate("Book")}>Work With Us <Icon.ArrowRight /></button>
+            <button className="btn-primary" onClick={() => navigate("Book")}>Reserve Your Date <Icon.ArrowRight /></button>
           </div>
+          
           <div className="section-reveal" style={{ position: "relative" }}>
-            <div style={{ width: "100%", paddingBottom: "120%", background: "linear-gradient(135deg, #1a1008 0%, #3a2010 50%, #0a0806 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <div style={{ textAlign: "center" }}>
-                <div style={{ fontSize: 80, marginBottom: 16 }}>📸</div>
-                <div style={{ fontFamily: FONTS.sans, fontSize: 11, letterSpacing: "0.2em", color: "rgba(245,240,235,0.3)", textTransform: "uppercase" }}>The Photographer</div>
-              </div>
-            </div>
+            <div style={{
+              width: "100%",
+              paddingBottom: "120%",
+              backgroundImage: "url('/images/about.jpg')",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+              borderRadius: "4px"
+            }} />
             <div style={{ position: "absolute", top: -20, right: -20, background: COLORS.ash, padding: "24px 32px", border: "1px solid rgba(200,169,110,0.3)" }}>
               <div style={{ fontFamily: FONTS.display, fontSize: 40, color: COLORS.gold, lineHeight: 1 }}>8+</div>
               <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: "rgba(245,240,235,0.5)", letterSpacing: "0.1em", marginTop: 4 }}>YEARS OF VISION</div>
@@ -1167,7 +1275,7 @@ function AboutPage({ setPage }) {
         </div>
       </section>
 
-      {/* Values */}
+      {/* Values Section (Luxury Premium Look - No Emojis) */}
       <section style={{ padding: "100px 24px", background: COLORS.obsidian }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
           <div className="section-reveal" style={{ textAlign: "center", marginBottom: 64 }}>
@@ -1176,14 +1284,13 @@ function AboutPage({ setPage }) {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 32 }}>
             {[
-              { icon: "🎨", title: "Artistry First", desc: "Every frame is composed with painterly intention. We study light, shadow, and emotion the way a master studies their craft." },
-              { icon: "💛", title: "Emotional Truth", desc: "We seek the authentic — the tear before the embrace, the laugh that escapes. Real moments outlast posed perfection." },
-              { icon: "⚡", title: "Technical Excellence", desc: "The finest equipment, cutting-edge editing, color science that honors your skin tone. Premium tools for premium results." },
-              { icon: "🌍", title: "Global Vision", desc: "Trained in international photography traditions. Sensitive to cultural nuance. Shooting across India and worldwide." },
+              { title: "Artistry First", desc: "Every frame is composed with painterly intention. We study light, shadow, and emotion the way a master studies their craft." },
+              { title: "Emotional Truth", desc: "We seek the authentic — the tear before the embrace, the laugh that escapes. Real moments outlast posed perfection." },
+              { title: "Technical Excellence", desc: "The finest equipment, cutting-edge editing, color science that honors your skin tone. Premium tools for premium results." },
+              { title: "Global Vision", desc: "Trained in international photography traditions. Sensitive to cultural nuance. Shooting across India and worldwide." },
             ].map((v, i) => (
-              <div key={i} className="section-reveal gold-border-gradient card-hover" style={{ padding: "40px 32px", background: COLORS.ash }}>
-                <div style={{ fontSize: 36, marginBottom: 20 }}>{v.icon}</div>
-                <h3 style={{ fontFamily: FONTS.display, fontSize: 22, color: COLORS.chalk, marginBottom: 12 }}>{v.title}</h3>
+              <div key={i} className="section-reveal card-hover" style={{ padding: "48px 32px", background: COLORS.ash, border: "1px solid rgba(245,240,235,0.03)", textAlign: "center" }}>
+                <h3 style={{ fontFamily: FONTS.display, fontSize: 22, color: COLORS.chalk, marginBottom: 20 }}>{v.title}</h3>
                 <p style={{ fontSize: 15, color: "rgba(245,240,235,0.55)", lineHeight: 1.8 }}>{v.desc}</p>
               </div>
             ))}
@@ -1191,7 +1298,7 @@ function AboutPage({ setPage }) {
         </div>
       </section>
 
-      {/* Timeline */}
+      {/* Timeline Section (Refined Alignment) */}
       <section style={{ padding: "100px 24px", background: COLORS.carbon }}>
         <div style={{ maxWidth: 700, margin: "0 auto" }}>
           <div className="section-reveal" style={{ textAlign: "center", marginBottom: 64 }}>
@@ -1207,11 +1314,11 @@ function AboutPage({ setPage }) {
             { year: "2024", event: "International expansion. Paris, Bali, Maldives. Team of 6 specialists." },
           ].map((item, i) => (
             <div key={i} className="section-reveal" style={{ display: "flex", gap: 32, marginBottom: 40, position: "relative" }}>
-              <div style={{ width: 80, flexShrink: 0, textAlign: "right" }}>
-                <span style={{ fontFamily: FONTS.display, fontSize: 14, color: COLORS.gold, fontWeight: 600 }}>{item.year}</span>
+              <div style={{ width: 80, flexShrink: 0, textAlign: "right", paddingTop: 2 }}>
+                <span style={{ fontFamily: FONTS.display, fontSize: 16, color: COLORS.gold, fontWeight: 600 }}>{item.year}</span>
               </div>
               <div style={{ width: 1, background: "linear-gradient(180deg, rgba(200,169,110,0.6), rgba(200,169,110,0.1))", flexShrink: 0, position: "relative" }}>
-                <div style={{ width: 8, height: 8, borderRadius: "50%", background: COLORS.gold, position: "absolute", top: 0, left: -3.5 }} />
+                <div style={{ width: 9, height: 9, borderRadius: "50%", background: COLORS.gold, position: "absolute", top: 6, left: -4, boxShadow: "0 0 10px rgba(200,169,110,0.5)" }} />
               </div>
               <div style={{ paddingBottom: 8 }}>
                 <p style={{ fontSize: 16, color: "rgba(245,240,235,0.7)", lineHeight: 1.7 }}>{item.event}</p>
@@ -1225,6 +1332,7 @@ function AboutPage({ setPage }) {
 }
 
 // ─── SERVICES PAGE ─────────────────────────────────────────────────────────────
+// ─── SERVICES PAGE ────────────────────────────────────────────────────────────
 function ServicesPage({ setPage }) {
   useScrollReveal();
   const navigate = (p) => { setPage(p); window.scrollTo({ top: 0, behavior: "smooth" }); };
@@ -1233,27 +1341,63 @@ function ServicesPage({ setPage }) {
     <div style={{ paddingTop: 100 }}>
       <section style={{ padding: "80px 24px 100px", background: COLORS.carbon }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
+          
+          {/* Header Section */}
           <div className="section-reveal" style={{ textAlign: "center", marginBottom: 80 }}>
-            <SectionLabel>What We Offer</SectionLabel>
+            <SectionLabel>Our Expertise</SectionLabel>
             <h1 className="section-title">Photography Services</h1>
             <p style={{ fontSize: 17, color: "rgba(245,240,235,0.55)", maxWidth: 600, margin: "16px auto 0", lineHeight: 1.8 }}>
-              Every service is delivered with our signature cinematic approach and unwavering commitment to excellence.
+              Every assignment is delivered with our signature cinematic approach, tailored to your distinct narrative.
             </p>
           </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 2, background: "rgba(245,240,235,0.04)" }}>
+
+          {/* Premium Services Grid */}
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 32 }}>
             {SERVICES.map((s, i) => (
-              <div key={i} className="section-reveal card-hover" style={{ background: COLORS.carbon, padding: "56px 40px", position: "relative" }}>
-                {s.tag && <span className="tag" style={{ position: "absolute", top: 28, right: 28 }}>{s.tag}</span>}
-                <div style={{ fontSize: 44, marginBottom: 24 }}>{s.icon}</div>
-                <h2 style={{ fontFamily: FONTS.display, fontSize: 26, color: COLORS.chalk, marginBottom: 16 }}>{s.title}</h2>
-                <p style={{ fontSize: 16, color: "rgba(245,240,235,0.55)", lineHeight: 1.8, marginBottom: 28 }}>{s.desc}</p>
-                <div style={{ borderTop: "1px solid rgba(245,240,235,0.08)", paddingTop: 24, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                  <span style={{ fontFamily: FONTS.sans, fontSize: 13, color: COLORS.gold }}>{s.price}</span>
-                  <button className="btn-ghost" onClick={() => navigate("Book")}>Book Now <Icon.ArrowRight /></button>
+              <div key={i} className="section-reveal card-hover" style={{ 
+                background: COLORS.ash, 
+                padding: "48px 40px", 
+                position: "relative", 
+                border: "1px solid rgba(245,240,235,0.03)", 
+                display: "flex", 
+                flexDirection: "column" 
+              }}>
+                
+                {/* Luxury Numbering (Replaced Emojis) */}
+                <div style={{ fontFamily: FONTS.display, fontSize: 40, color: COLORS.gold, opacity: 0.6, marginBottom: 24, lineHeight: 1 }}>
+                  0{i + 1}
                 </div>
+                
+                <h2 style={{ fontFamily: FONTS.display, fontSize: 26, color: COLORS.chalk, marginBottom: 16 }}>{s.title}</h2>
+                <p style={{ fontSize: 16, color: "rgba(245,240,235,0.55)", lineHeight: 1.8, marginBottom: 32, flexGrow: 1 }}>{s.desc}</p>
+                
+                {/* Elegant Footer Line & Button */}
+                <div style={{ borderTop: "1px solid rgba(200,169,110,0.2)", paddingTop: 24, display: "flex", alignItems: "center" }}>
+                  <button 
+                    onClick={() => navigate("Book")} 
+                    style={{ 
+                      background: "transparent", 
+                      border: "none", 
+                      color: COLORS.gold, 
+                      fontFamily: FONTS.sans, 
+                      fontSize: 12, 
+                      letterSpacing: "0.15em", 
+                      textTransform: "uppercase", 
+                      display: "flex", 
+                      alignItems: "center", 
+                      gap: 8, 
+                      cursor: "pointer", 
+                      fontWeight: 600 
+                    }}
+                  >
+                    Inquire Now <Icon.ArrowRight />
+                  </button>
+                </div>
+                
               </div>
             ))}
           </div>
+          
         </div>
       </section>
     </div>
@@ -1271,23 +1415,73 @@ function PortfolioPage() {
 
   return (
     <div style={{ paddingTop: 100 }}>
-      {/* Lightbox */}
-      {lightbox && (
-        <div className="lightbox" onClick={() => setLightbox(null)}>
-          <button style={{ position: "absolute", top: 24, right: 24, background: "none", color: COLORS.chalk, fontSize: 24 }} onClick={() => setLightbox(null)}>
-            <Icon.X />
-          </button>
-          <div style={{ maxWidth: 800, width: "100%" }}>
-            <div style={{ width: "100%", height: 600, background: lightbox.gradient, display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <div style={{ textAlign: "center" }}>
-                <div style={{ fontSize: 80, marginBottom: 16 }}>📸</div>
-                <div style={{ fontFamily: FONTS.display, fontSize: 24, color: COLORS.chalk }}>{lightbox.title}</div>
-                <div style={{ fontFamily: FONTS.sans, fontSize: 12, color: COLORS.gold, marginTop: 8, letterSpacing: "0.15em", textTransform: "uppercase" }}>{lightbox.category}</div>
-              </div>
-            </div>
-          </div>
+{/* Lightbox */}
+{lightbox && (
+  <div className="lightbox" onClick={() => setLightbox(null)} style={{ 
+    position: "fixed", 
+    inset: 0, 
+    background: "rgba(10, 10, 10, 0.95)", 
+    zIndex: 9999, 
+    display: "flex", 
+    alignItems: "center", 
+    justifyContent: "center",
+    backdropFilter: "blur(8px)"
+  }}>
+    {/* Close Button */}
+    <button style={{ 
+      position: "absolute", 
+      top: 24, 
+      right: 24, 
+      background: "none", 
+      color: COLORS.chalk, 
+      fontSize: 32, 
+      cursor: "pointer", 
+      border: "none",
+      zIndex: 10000 
+    }} onClick={() => setLightbox(null)}>
+      <Icon.X />
+    </button>
+    
+    {/* Main Container */}
+    <div style={{ 
+      maxWidth: "90vw", 
+      maxHeight: "80vh", 
+      display: "flex", 
+      flexDirection: "column", 
+      alignItems: "center",
+      position: "relative"
+    }} onClick={(e) => e.stopPropagation()}>
+      
+      {/* 🎯 FIXED: Real <img> tag with objectFit contain ensures the entire image is displayed perfectly without any cropping */}
+      <img 
+        src={lightbox.gradient.match(/url\('(.*?)'\)/)[1]} 
+        alt={lightbox.title}
+        style={{ 
+          maxWidth: "100%", 
+          maxHeight: "70vh", 
+          objectFit: "contain",
+          boxShadow: "0 20px 40px rgba(0,0,0,0.5)",
+          borderRadius: "4px"
+        }}
+      />
+
+      {/* Info Plate below the image */}
+      <div style={{ 
+        textAlign: "center", 
+        marginTop: 16,
+        width: "100%"
+      }}>
+        <div style={{ fontFamily: FONTS.display, fontSize: "clamp(1.2rem, 2.5vw, 1.8rem)", color: COLORS.chalk, letterSpacing: "0.02em" }}>
+          {lightbox.title}
         </div>
-      )}
+        <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: COLORS.gold, marginTop: 6, letterSpacing: "0.2em", textTransform: "uppercase" }}>
+          {lightbox.category}
+        </div>
+      </div>
+
+    </div>
+  </div>
+)}
 
       <section style={{ padding: "80px 24px 100px" }}>
         <div style={{ maxWidth: 1400, margin: "0 auto" }}>
@@ -1308,7 +1502,7 @@ function PortfolioPage() {
           {/* Masonry Gallery */}
           <div className="masonry-grid">
             {filtered.map((item, i) => (
-              <div key={item.id} className="masonry-item section-reveal portfolio-item" style={{ position: "relative", overflow: "hidden", cursor: "pointer" }}
+              <div key={item.id} className="masonry-item portfolio-item" style={{ position: "relative", overflow: "hidden", cursor: "pointer" }}
                 onClick={() => setLightbox(item)}>
                 <div style={{
                   width: "100%",
@@ -1318,7 +1512,7 @@ function PortfolioPage() {
                 }}>
                   <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <div style={{ textAlign: "center" }}>
-                      <div style={{ fontSize: 36, marginBottom: 8 }}>📸</div>
+                      {/* 🎯 FIXED: Camera icon removed from grid items */}
                       <div style={{ fontFamily: FONTS.sans, fontSize: 10, letterSpacing: "0.15em", color: "rgba(245,240,235,0.3)", textTransform: "uppercase" }}>{item.category}</div>
                     </div>
                   </div>
@@ -1435,7 +1629,7 @@ function TestimonialsPage() {
 
           {/* Google reviews trust badge */}
           <div className="section-reveal" style={{ marginTop: 64, display: "flex", justifyContent: "center", gap: 48, flexWrap: "wrap" }}>
-            {[{ label: "Google Reviews", value: "4.9/5", count: "87 reviews" }, { label: "WeddingWire", value: "5.0/5", count: "64 reviews" }, { label: "Instagram", value: "12K+", count: "followers" }].map((r, i) => (
+            {[{ label: "Google Reviews", value: "4.9/5", count: "87 reviews" }, { label: "WeddingWire", value: "5.0/5", count: "64 reviews" }, { label: "Instagram", value: "7K+", count: "followers" }].map((r, i) => (
               <div key={i} style={{ textAlign: "center", padding: "24px 32px", background: COLORS.ash, border: "1px solid rgba(245,240,235,0.06)" }}>
                 <div style={{ fontFamily: FONTS.display, fontSize: 28, color: COLORS.gold }}>{r.value}</div>
                 <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: COLORS.gold, letterSpacing: "0.1em", textTransform: "uppercase", marginTop: 4 }}>{r.label}</div>
@@ -1495,12 +1689,37 @@ function ContactPage() {
   const [sent, setSent] = useState(false);
   useScrollReveal();
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!form.name || !form.email || !form.message) return;
-    setSent(true);
-    setForm({ name: "", email: "", phone: "", message: "" });
-    setTimeout(() => setSent(false), 4000);
+    
+    // Naya Web3Forms API Call
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "21898648-0b8b-458a-b278-3ed78a297d27", // ACCESS key exactly same rakha hai
+          subject: `New Contact Inquiry from ${form.name}`,
+          name: form.name,
+          email: form.email,
+          phone: form.phone || "Not provided",
+          message: form.message,
+        }),
+      });
+
+      const result = await response.json();
+      if (result.success) {
+        setSent(true);
+        setForm({ name: "", email: "", phone: "", message: "" });
+        setTimeout(() => setSent(false), 4000);
+      }
+    } catch (error) {
+      console.error("Error sending message:", error);
+    }
   };
 
   return (
@@ -1516,31 +1735,75 @@ function ContactPage() {
               Whether you have a specific vision or need creative direction — we're here. Every great project begins with a conversation.
             </p>
 
-            {[
-              { icon: <Icon.Mail />, label: "Email", value: "hello@makervibes.in" },
-              { icon: <Icon.Phone />, label: "Phone / WhatsApp", value: "+91 98765 43210" },
-              { icon: <Icon.MapPin />, label: "Studio", value: "Ludhiana, Punjab, India" },
-              { icon: <Icon.Instagram />, label: "Instagram", value: "@themakervibes" },
-            ].map((c, i) => (
-              <div key={i} style={{ display: "flex", gap: 20, marginBottom: 28 }}>
-                <span style={{ color: COLORS.gold, marginTop: 2 }}>{c.icon}</span>
-                <div>
-                  <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: "rgba(245,240,235,0.4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 4 }}>{c.label}</div>
-                  <div style={{ fontSize: 16, color: COLORS.chalk }}>{c.value}</div>
-                </div>
+            {/* Clickable Email */}
+            <a href="mailto:themakervibes@gmail.com" style={{ display: "flex", gap: 20, marginBottom: 28, textDecoration: "none" }}>
+              <span style={{ color: COLORS.gold, marginTop: 2 }}><Icon.Mail /></span>
+              <div>
+                <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: "rgba(245,240,235,0.4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 4 }}>Email</div>
+                <div style={{ fontSize: 16, color: COLORS.chalk }}>themakervibes@gmail.com</div>
               </div>
-            ))}
+            </a>
 
-            {/* WhatsApp CTA */}
+            {/* Clickable Phone / WhatsApp */}
+            <a href="tel:+919876445623" style={{ display: "flex", gap: 20, marginBottom: 28, textDecoration: "none" }}>
+              <span style={{ color: COLORS.gold, marginTop: 2 }}><Icon.Phone /></span>
+              <div>
+                <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: "rgba(245,240,235,0.4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 4 }}>Phone / WhatsApp</div>
+                <div style={{ fontSize: 16, color: COLORS.chalk }}>+91 98764 45623</div>
+              </div>
+            </a>
+
+            {/* Studio Location (Non-clickable just info) */}
+            <div style={{ display: "flex", gap: 20, marginBottom: 28 }}>
+              <span style={{ color: COLORS.gold, marginTop: 2 }}><Icon.MapPin /></span>
+              <div>
+                <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: "rgba(245,240,235,0.4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 4 }}>Studio</div>
+                <div style={{ fontSize: 16, color: COLORS.chalk }}>Ludhiana, Punjab, India</div>
+              </div>
+            </div>
+
+            {/* Clickable Instagram */}
+            <a href="https://instagram.com/themakervibes_photography" target="_blank" rel="noopener noreferrer" style={{ display: "flex", gap: 20, marginBottom: 28, textDecoration: "none" }}>
+              <span style={{ color: COLORS.gold, marginTop: 2 }}><Icon.Instagram /></span>
+              <div>
+                <div style={{ fontFamily: FONTS.sans, fontSize: 11, color: "rgba(245,240,235,0.4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 4 }}>Instagram</div>
+                <div style={{ fontSize: 16, color: COLORS.chalk }}>themakervibes_photography</div>
+              </div>
+            </a>
+
+            {/* WhatsApp Pre-filled Button (Premium Look) */}
             <a
-              href="https://wa.me/919876543210"
-              target="_blank"
+              href="https://wa.me/919876445623?text=Hi%20The%20Maker%20Vibes!%20I%20would%20like%20to%20inquire%20about%20a%20photography%20session."
+              target="_blank" 
               rel="noopener noreferrer"
-              style={{ display: "inline-flex", alignItems: "center", gap: 12, marginTop: 32, padding: "16px 28px", background: "#25d366", color: "white", fontFamily: FONTS.sans, fontSize: 13, letterSpacing: "0.08em", fontWeight: 600, textDecoration: "none", transition: "transform 0.3s" }}
-              onMouseEnter={e => e.currentTarget.style.transform = "translateY(-2px)"}
-              onMouseLeave={e => e.currentTarget.style.transform = "translateY(0)"}
+              style={{ 
+                display: "inline-flex", 
+                alignItems: "center", 
+                gap: "10px", 
+                marginTop: "32px", 
+                padding: "14px 32px", 
+                background: "transparent", 
+                color: "#c8a96e", 
+                border: "1px solid rgba(200,169,110,0.5)", 
+                fontFamily: FONTS.sans, 
+                fontSize: "13px", 
+                letterSpacing: "0.12em", 
+                fontWeight: 600, 
+                textTransform: "uppercase",
+                textDecoration: "none",
+                whiteSpace: "nowrap", 
+                transition: "all 0.3s ease" 
+              }}
+              onMouseEnter={(e) => { 
+                e.currentTarget.style.background = "rgba(200,169,110,0.1)"; 
+                e.currentTarget.style.transform = "translateY(-2px)"; 
+              }}
+              onMouseLeave={(e) => { 
+                e.currentTarget.style.background = "transparent"; 
+                e.currentTarget.style.transform = "translateY(0)"; 
+              }}
             >
-              <Icon.WhatsApp /> Chat on WhatsApp
+              <Icon.WhatsApp /> CHAT ON WHATSAPP
             </a>
           </div>
 
@@ -1575,7 +1838,6 @@ function ContactPage() {
     </div>
   );
 }
-
 // ─── BOOKING PAGE ─────────────────────────────────────────────────────────────
 function BookingPage() {
   const [step, setStep] = useState(1);
@@ -1585,9 +1847,38 @@ function BookingPage() {
   const [submitted, setSubmitted] = useState(false);
   useScrollReveal();
 
-  const handleSubmit = () => {
+  const handleSubmit = async () => {
     if (!booking.service || !booking.date || !booking.name || !booking.email) return;
-    setSubmitted(true);
+
+    // Naya Web3Forms API Call
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "21898648-0b8b-458a-b278-3ed78a297d27", // YOUR ACCESS KEY
+          subject: `New Photography Booking Request - ${booking.service}`,
+          Client_Name: booking.name,
+          Client_Email: booking.email,
+          Client_Phone: booking.phone || "Not provided",
+          Service: booking.service,
+          Event_Date: booking.date,
+          Location: booking.location || "Not specified",
+          Budget: booking.budget || "To discuss",
+          Additional_Notes: booking.notes || "None",
+        }),
+      });
+
+      const result = await response.json();
+      if (result.success) {
+        setSubmitted(true);
+      }
+    } catch (error) {
+      console.error("Error sending booking:", error);
+    }
   };
 
   const steps = ["Service", "Details", "Contact", "Confirm"];
@@ -1674,7 +1965,7 @@ function BookingPage() {
                     <span style={{ fontSize: 28, flexShrink: 0 }}>{s.icon}</span>
                     <div>
                       <div style={{ fontFamily: FONTS.display, fontSize: 17, marginBottom: 2 }}>{s.title}</div>
-                      <div style={{ fontFamily: FONTS.sans, fontSize: 12, color: COLORS.gold }}>{s.price}</div>
+                      
                     </div>
                     {booking.service === s.title && <span style={{ marginLeft: "auto", color: COLORS.gold }}><Icon.Check /></span>}
                   </button>
@@ -2191,10 +2482,15 @@ export default function App() {
       <main>{renderPage()}</main>
       <Footer setPage={setPage} />
 
-      {/* WhatsApp Float */}
-      <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" className="whatsapp-float" title="Chat on WhatsApp">
+      {/* WhatsApp Float
+      <a 
+        href="https://wa.me/919876445623?text=Hi%20The%20Maker%20Vibes!%20I%20would%20like%20to%20inquire%20about%20a%20photography%20session." 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        className="whatsapp-float"
+      >
         <Icon.WhatsApp />
-      </a>
+      </a> */}
 
       {/* Newsletter strip */}
       <div style={{ background: COLORS.ash, borderTop: "1px solid rgba(200,169,110,0.15)", padding: "24px 48px", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 16, position: "relative", zIndex: 1 }}>
